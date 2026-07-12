@@ -554,7 +554,7 @@ document.addEventListener('DOMContentLoaded', () => {
         lapCtx.textBaseline = 'middle';
         lapCtx.shadowColor = '#00f0ff';
         lapCtx.shadowBlur = 18;
-        lapCtx.fillText('codewithanurag', 256, 170);
+        lapCtx.fillText('SUMUiloveyoumore', 256, 170);
 
         lapCtx.shadowBlur = 0;
         lapCtx.fillStyle = 'rgba(0, 240, 255, 0.65)';

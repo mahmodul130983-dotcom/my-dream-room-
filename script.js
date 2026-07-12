@@ -961,7 +961,7 @@ document.addEventListener('DOMContentLoaded', () => {
             actionText = isLampOn ? 'Release Lamp Rope 💡' : 'Pull Lamp Rope 💡';
         } else if (distToSwitch < 2.2) {
             activeTarget = 'switch';
-            actionText = isCeilingLit ? 'Turn Off Main Light 🔌' : 'Turn On Main Light 🔌';
+            actionText = isCeilingLit ? 'Sumu u can,Turn Off Main Light 🔌' : 'Turn On Main Light 🔌';
         }
 
         if (activeTarget) {
